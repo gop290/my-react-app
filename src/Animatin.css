@@ -1,0 +1,319 @@
+/* * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #050816;
+  color: white;
+  font-family: Arial, sans-serif;
+} */
+
+.app {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 8%;
+  gap: 50px;
+}
+
+/* ---------------- CONTENT ---------------- */
+
+.content {
+  width: 45%;
+  z-index: 2;
+}
+
+.small-title {
+  color: #61dafb;
+  letter-spacing: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* h1 {
+  font-size: clamp(50px, 7vw, 100px);
+  line-height: 0.95;
+  margin: 20px 0;
+} */
+
+h1 span {
+  color: #61dafb;
+}
+
+.description {
+  max-width: 550px;
+  color: #9ca3af;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* ---------------- STEPS ---------------- */
+
+.steps {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #252a3a;
+  border-radius: 30px;
+  color: #777;
+  transition: 0.4s;
+}
+
+.step.active {
+  color: white;
+  border-color: #61dafb;
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #61dafb33;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* ---------------- SVG ---------------- */
+
+.animation {
+  position: relative;
+  width: 55%;
+  max-width: 650px;
+}
+
+.web-svg {
+  width: 100%;
+  overflow: visible;
+}
+
+.circle {
+  fill: none;
+  stroke: #1c2338;
+  stroke-width: 1;
+}
+
+.circle1 {
+  animation: rotate 20s linear infinite;
+  transform-origin: center;
+}
+
+.circle2 {
+  animation: rotateReverse 15s linear infinite;
+  transform-origin: center;
+}
+
+.path {
+  fill: none;
+  stroke: #28324f;
+  stroke-width: 2;
+  stroke-dasharray: 10 10;
+  animation: dash 5s linear infinite;
+}
+
+/* ---------------- TECH CIRCLES ---------------- */
+
+.tech {
+  transition: 0.5s;
+}
+
+.tech-circle {
+  stroke-width: 3;
+  fill: #080d1d;
+  transition: 0.5s;
+}
+
+.html {
+  stroke: #e44d26;
+}
+
+.css {
+  stroke: #264de4;
+}
+
+.js {
+  stroke: #f7df1e;
+}
+
+.react {
+  stroke: #61dafb;
+}
+
+.tech-text {
+  fill: white;
+  font-size: 13px;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+.tech.selected {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(1.18);
+}
+
+.tech.selected .tech-circle {
+  filter: drop-shadow(0 0 15px currentColor);
+}
+
+/* ---------------- CENTER ---------------- */
+
+.center {
+  fill: #0b1125;
+  stroke: #61dafb;
+  stroke-width: 2;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.center-title {
+  fill: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* ---------------- CODE WINDOW ---------------- */
+
+.code-window {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  border: 1px solid #26304b;
+  background: #080d1b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px #0008;
+}
+
+.window-header {
+  height: 30px;
+  background: #11182a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 12px;
+}
+
+.window-header span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #555;
+}
+
+.code {
+  padding: 18px;
+  font-family: monospace;
+  line-height: 1.8;
+  font-size: 13px;
+  min-height: 100px;
+}
+
+.purple {
+  color: #c084fc;
+}
+
+.blue {
+  color: #61dafb;
+}
+
+.green {
+  color: #86efac;
+  animation: typing 0.5s ease;
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateReverse {
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes typing {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 900px) {
+
+  .hero {
+    flex-direction: column;
+    padding-top: 80px;
+  }
+
+  .content,
+  .animation {
+    width: 100%;
+  }
+
+  .content {
+    text-align: center;
+  }
+
+  .description {
+    margin: auto;
+  }
+
+  .steps {
+    justify-content: center;
+  }
+
+  .animation {
+    max-width: 600px;
+  }
+}

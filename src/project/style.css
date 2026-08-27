@@ -1,0 +1,64 @@
+body {
+  color: blue;
+  background-color: black;
+}
+
+h2 {
+  width: 80px;
+  height: 200px;
+  background-color: red;
+}
+
+#how {
+  background: blue;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/*hhgkgfgdfg*/
+.boxred {
+  width: 100px;
+  height: 100px;
+  background: blue;
+  margin: 10px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  background: red, green, blue;
+}
+
+.boxgreen {
+  width: 100px;
+  height: 100px;
+  background: blue;
+  margin: 10px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  background: red, green, blue;
+}
+
+.boxblue {
+  width: 100px;
+  height: 100px;
+  background: blue;
+  margin: 10px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  background: red, green, blue;
+}
+
+button, .box3 {
+  background-color: orange;
+  color: black;
+  border: 2px solid green;
+  border-radius: 10px;
+}
+
+.box3 {
+  width: 200px;
+  height: 200px;
+  background: greenyellow;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,57 @@
+@use 'variables';
+@use 'button';
+$name:"how";
+$font:Arial,Helvetica,sans-serif;
+$colors: red, green, blue;
+$colors2:(
+prime:blue,
+danger:pink
+);
+@mixin box{
+  width: 200px;
+  height: 200px;
+  background: greenyellow;
+
+}
+
+body {
+  color: variables.$primary-color;
+  background-color: variables.$back;
+}
+h2{
+  width: variables.$head-width;
+  height: variables.$head-height;
+  
+@if variables.$head-back== dd{
+  background-color: green;
+}@else{
+  background-color: red;
+}
+}
+##{$name}{
+background:map-get($colors2 , prime );
+font-family: $font;
+}//here the heading
+/*hhgkgfgdfg*/
+@each $i in $colors {
+  .box#{$i}{
+    width: 100px;
+    height: 100px;
+    background: blue;
+    margin: 10px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background: $colors;
+  }
+}
+button{
+  background-color: button.$prime;
+  color:button.$color;
+  border: button.$border;
+  border-radius: button.$radius;
+}
+.box3{
+  @include box;
+  @extend button;
+}
